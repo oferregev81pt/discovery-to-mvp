@@ -39,7 +39,7 @@ Outputs, decision logs, prototypes and decks from a run (`evals/runs/`) and the 
 
 ## What is and isn't verified
 
-- The checker and its tests run and pass: `python3 evals/test_checker.py`, `python3 evals/test_slide_preview.py`, `python3 evals/test_repo_clean.py`.
+- The checker and its tests run and pass: `python3 evals/test_checker.py`, `python3 evals/test_repo_clean.py`.
 - The golden assertions come from reading the raw transcripts. The `must_not_match` traps were confirmed to exist in the raw text, and planted regressions were each caught.
 - Runs of the skills on the sample case were judged in the session that produced them, and the first runs had no v1.0 baseline. Treat any rubric score from a self-run as generous.
 - Not covered: the audit against planted defects (rubric 10), the pushback loop (5.7), a case with more than two personas or a real why-now.
